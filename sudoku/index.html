@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Pro Solver - Visualisasi DFS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Sudoku <span class="highlight">Pro</span></h1>
+            <p>Visualisasi Algoritma Depth-First Search (DFS)</p>
+        </header>
+        
+        <main>
+            <div class="glass-panel main-panel">
+                <div class="panel-header">
+                    <div class="setting-group">
+                        <label for="difficulty"><i class="fas fa-layer-group"></i> Level:</label>
+                        <select id="difficulty" class="glass-select">
+                            <option value="easy">Mudah</option>
+                            <option value="medium" selected>Sedang</option>
+                            <option value="hard">Sulit</option>
+                        </select>
+                        <button id="btn-generate" class="icon-btn" title="Buat Papan Baru"><i class="fas fa-sync-alt"></i></button>
+                    </div>
+                    <div class="setting-group">
+                        <label for="speed"><i class="fas fa-tachometer-alt"></i> Kecepatan:</label>
+                        <input type="range" id="speed" min="1" max="100" value="80" class="glass-slider">
+                    </div>
+                </div>
+
+                <div class="board-container">
+                    <div id="sudoku-board" class="sudoku-board"></div>
+                </div>
+                
+                <div class="numpad-container">
+                    <div class="numpad" id="numpad">
+                        <button class="num-btn" data-val="1">1</button>
+                        <button class="num-btn" data-val="2">2</button>
+                        <button class="num-btn" data-val="3">3</button>
+                        <button class="num-btn" data-val="4">4</button>
+                        <button class="num-btn" data-val="5">5</button>
+                        <button class="num-btn" data-val="6">6</button>
+                        <button class="num-btn" data-val="7">7</button>
+                        <button class="num-btn" data-val="8">8</button>
+                        <button class="num-btn" data-val="9">9</button>
+                        <button class="num-btn action-btn" id="btn-delete" title="Hapus"><i class="fas fa-eraser"></i></button>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="btn-solve" class="btn primary glow-effect"><i class="fas fa-play"></i> Mulai Visualisasi</button>
+                    <button id="btn-pause" class="btn warning hidden"><i class="fas fa-pause"></i> Jeda</button>
+                    <button id="btn-stop" class="btn danger hidden"><i class="fas fa-stop"></i> Berhenti</button>
+                    <button id="btn-clear" class="btn secondary"><i class="fas fa-trash-alt"></i> Bersihkan</button>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Dibuat dengan ❤️ untuk Pembelajaran Algoritma</p>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
